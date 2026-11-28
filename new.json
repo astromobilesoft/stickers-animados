@@ -2,13 +2,7 @@
    "android_play_store_link":"https://play.google.com/store/apps/details?id=com.astromobile.stickers.animados",
    "ios_app_store_link":"",
    "sticker_packs":[
-       {
-         "identifier":"sonido1",
-         "name":"Sonido 1",
-         "animated_sticker_pack":true,
-         "stickers":"5"
-      },
-       {
+      {
          "identifier":"halloween1",
          "name":"Halloween 1",
          "animated_sticker_pack":true,
